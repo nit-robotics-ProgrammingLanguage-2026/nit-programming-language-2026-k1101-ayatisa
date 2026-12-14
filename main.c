@@ -31,7 +31,7 @@ int main(void)
     for (int i = 2; i <= n; i++) {
         if (is_composite[i] == 0) {
             count++;
-        }
+        }  
     }
 
     printf("%d\n", count);   
